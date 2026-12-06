@@ -35,8 +35,8 @@ export const COMPANY_INFO = {
     role: 'Co-Founder',
   },
 
-  // Google Sheets Apps Script Web App URL (Baad mein yahan paste karein)
-  googleSheetScriptUrl: '',
+  googleSheetScriptUrl: 'https://script.google.com/macros/s/AKfycbwkLjnDLGUzS4BWl0dmOu8DxBKajp9nrdkReBUVAby_VDt1N60GO2B9iMnPjDrSMdmTMg/exec',
+
 };
 
 export const CITIES = [
