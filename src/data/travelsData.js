@@ -30,9 +30,10 @@ export const COMPANY_INFO = {
     name: 'Sourav Kumar',
     role: 'Founder & CEO',
   },
-  coFounder: {
+    coFounder: {
     name: 'Kishan Singh',
     role: 'Co-Founder',
+    photoUrl: '/cofounder.png',
   },
 
   googleSheetScriptUrl: 'https://script.google.com/macros/s/AKfycbxcNE9R9L_bO4_951dn6B1XhZC_x6EW2fDTIoNVzlNV1ylHWOsqOkIYrXlLGK2wY7hOrw/exec',
