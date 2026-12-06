@@ -1,0 +1,352 @@
+---
+import '../styles/global.css';
+import { COMPANY_INFO } from '../data/travelsData.js';
+import Navbar from '../components/Navbar.astro';
+import BookingSystem from '../components/BookingSystem.jsx';
+import Footer from '../components/Footer.astro';
+import {
+  Star,
+  BadgeCheck,
+  Car,
+  UserCheck,
+  MapPin,
+  HeartHandshake,
+  ShieldCheck,
+  Instagram,
+} from 'lucide-react';
+
+const fullLogoUrl = `${COMPANY_INFO.siteUrl}/logo.png`;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <title>{COMPANY_INFO.name} | Outstation Cab &amp; Car Rental in Jamshedpur (Tata)</title>
+    <meta
+      name="description"
+      content="Book clean AC Swift Dzire and Maruti Ertiga cabs from Tata (Jamshedpur) to Ranchi (₹1800), Dhanbad (₹2700), Kolkata (₹5000) with Shiv Travels."
+    />
+
+    <!-- Favicon (Google Search & Browser Tab Logo) -->
+    <link rel="icon" type="image/png" sizes="48x48" href="/logo.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/logo.png" />
+    <link rel="shortcut icon" href="/logo.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/logo.png" />
+
+    <!-- WhatsApp & Social Link Share Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={COMPANY_INFO.name} />
+    <meta
+      property="og:title"
+      content={`${COMPANY_INFO.name} | Outstation Cab & Car Rental in Jamshedpur`}
+    />
+    <meta
+      property="og:description"
+      content="Tata to Ranchi ₹1800, Dhanbad ₹2700, Kolkata ₹5000. Clean AC Swift Dzire & Ertiga cabs directly from our own fleet."
+    />
+    <meta property="og:url" content={COMPANY_INFO.siteUrl} />
+    <meta property="og:image" content={fullLogoUrl} />
+    <meta property="og:image:secure_url" content={fullLogoUrl} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={`${COMPANY_INFO.name} | Outstation Cab Service`} />
+    <meta
+      name="twitter:description"
+      content="Book clean AC Swift Dzire & Maruti Ertiga cabs from Jamshedpur (Tata)."
+    />
+    <meta name="twitter:image" content={fullLogoUrl} />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="antialiased selection:bg-blue-600 selection:text-white">
+    <Navbar />
+
+    <!-- Interactive React Island (Hero + Fare Calculator + Tata Packages + Fleet + Booking Form) -->
+    <BookingSystem client:load />
+
+    <!-- 5. PASSENGER REVIEWS -->
+    <section id="reviews" class="py-10 sm:py-14 px-3.5 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+          Passenger Feedback
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+          What Our Travellers Say
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-4 sm:gap-6">
+        <div class="glass-card p-5 sm:p-6 rounded-3xl space-y-3">
+          <div class="flex text-amber-400 gap-1">
+            <Star className="w-4 h-4 fill-current" />
+            <Star className="w-4 h-4 fill-current" />
+            <Star className="w-4 h-4 fill-current" />
+            <Star className="w-4 h-4 fill-current" />
+            <Star className="w-4 h-4 fill-current" />
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            &quot;Booked a Swift Dzire from Jamshedpur to Ranchi Airport for ₹1,800. Sharp on-time
+            pickup from doorstep, clean car, and polite behaviour.&quot;
+          </p>
+          <div class="pt-2 border-t border-slate-200/60">
+            <p class="text-sm font-bold text-slate-900">Rahul Verma</p>
+            <p class="text-xs text-slate-500">Tata → Ranchi Trip</p>
+          </div>
+        </div>
+
+        <div class="glass-card p-5 sm:p-6 rounded-3xl space-y-3">
+          <div class="flex text-amber-400 gap-1">
+            <Star className="w-4 h-4 fill-current" />
+            <Star className="w-4 h-4 fill-current" />
+            <Star className="w-4 h-4 fill-current" />
+            <Star className="w-4 h-4 fill-current" />
+            <Star className="w-4 h-4 fill-current" />
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            &quot;Hired an Ertiga for our family trip from Tata to Kolkata. Very comfortable seats
+            and smooth driving throughout NH-16. Highly recommended!&quot;
+          </p>
+          <div class="pt-2 border-t border-slate-200/60">
+            <p class="text-sm font-bold text-slate-900">Ankit Sharma</p>
+            <p class="text-xs text-slate-500">Tata → Kolkata Family Tour</p>
+          </div>
+        </div>
+
+        <div class="glass-card p-5 sm:p-6 rounded-3xl space-y-3">
+          <div class="flex text-amber-400 gap-1">
+            <Star className="w-4 h-4 fill-current" />
+            <Star className="w-4 h-4 fill-current" />
+            <Star className="w-4 h-4 fill-current" />
+            <Star className="w-4 h-4 fill-current" />
+            <Star className="w-4 h-4 fill-current" />
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            &quot;Because they operate their own fleet directly, there were no last-minute
+            cancellations. Best cab service for a Dhanbad trip.&quot;
+          </p>
+          <div class="pt-2 border-t border-slate-200/60">
+            <p class="text-sm font-bold text-slate-900">Priya Singh</p>
+            <p class="text-xs text-slate-500">Tata → Dhanbad Drop</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FOUNDER & CO-FOUNDER PROFILE + MSME CREDENTIALS -->
+    <section id="founder" class="py-10 sm:py-12 px-3.5 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="glass-card rounded-3xl p-6 sm:p-12">
+        <div class="grid lg:grid-cols-12 gap-8 sm:gap-10 items-center">
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-gradient-to-br from-slate-900 via-slate-800 to-blue-950 p-6 sm:p-7 text-white relative overflow-hidden">
+              <div class="flex items-center gap-4 mb-5">
+                <img
+                  src={COMPANY_INFO.founderPhotoUrl}
+                  onerror={`this.onerror=null;this.src='${COMPANY_INFO.founderPhotoFallback}';`}
+                  alt={COMPANY_INFO.founder.name}
+                  class="w-20 h-20 rounded-2xl object-cover border-2 border-blue-400 bg-slate-800 shrink-0"
+                />
+                <div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-blue-500/20 text-blue-300 text-[11px] font-bold">
+                    {COMPANY_INFO.founder.role}
+                  </span>
+                  <h3 class="text-xl font-extrabold mt-1">{COMPANY_INFO.founder.name}</h3>
+                  <p class="text-xs text-slate-300 mt-1">
+                    Co-Founder: <strong class="text-white">{COMPANY_INFO.coFounder.name}</strong>
+                  </p>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-white/15 space-y-2.5 text-xs text-slate-300">
+                <p class="flex items-center gap-2">
+                  <BadgeCheck className="w-4 h-4 text-emerald-400 shrink-0" />
+                  <span>{COMPANY_INFO.msmeStatus}</span>
+                </p>
+                <p class="flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-blue-400 shrink-0" />
+                  <span>MSME No.: {COMPANY_INFO.msmeNumber}</span>
+                </p>
+                <p class="flex items-center gap-2">
+                  <Car className="w-4 h-4 text-amber-400 shrink-0" />
+                  <span>100% Own Fleet (Swift Dzire &amp; Maruti Ertiga)</span>
+                </p>
+                <p class="flex items-center gap-2">
+                  <UserCheck className="w-4 h-4 text-emerald-400 shrink-0" />
+                  <span>Direct Owner Dispatch • {COMPANY_INFO.baseCity}</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-4 sm:space-y-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+              Leadership &amp; Company Profile
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+              Owned &amp; Managed Directly for Hassle-Free Travel.
+            </h2>
+            <p class="text-slate-600 text-xs sm:text-base leading-relaxed">
+              Led by Founder &amp; CEO <strong>{COMPANY_INFO.founder.name}</strong> and Co-Founder{' '}
+              <strong>{COMPANY_INFO.coFounder.name}</strong>, <strong>{COMPANY_INFO.name}</strong>{' '}
+              provides dependable outstation cab services from {COMPANY_INFO.baseCity}. Because we
+              operate our own vehicles directly without middlemen, passengers get clean AC cars,
+              fixed transparent fares, and punctual doorstep pickup.
+            </p>
+
+            <div class="grid sm:grid-cols-2 gap-3.5 pt-1">
+              <div class="p-4 rounded-2xl bg-white/90 border border-slate-200/80">
+                <h4 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                  <MapPin className="w-4 h-4 text-blue-600 shrink-0" /> Fixed Outstation Routes
+                </h4>
+                <p class="text-xs text-slate-500 mt-1">
+                  Special one-way rates from Tata to Ranchi (₹1,800), Dhanbad (₹2,700), and
+                  Kolkata (₹5,000).
+                </p>
+              </div>
+              <div class="p-4 rounded-2xl bg-white/90 border border-slate-200/80">
+                <h4 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                  <HeartHandshake className="w-4 h-4 text-blue-600 shrink-0" /> 24/7 Direct Support
+                </h4>
+                <p class="text-xs text-slate-500 mt-1">
+                  Call {COMPANY_INFO.callingDisplay} or WhatsApp {COMPANY_INFO.whatsappDisplay} for
+                  instant booking.
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-1">
+              <a
+                href={COMPANY_INFO.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-xs font-bold text-pink-600 bg-pink-50 hover:bg-pink-100 border border-pink-200 px-4 py-2.5 rounded-xl transition"
+              >
+                <Instagram className="w-4 h-4" /> Follow Shiv Travels on Instagram ({COMPANY_INFO.instagramHandle})
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. COMPLETE TERMS & CONDITIONS, ₹500 CANCELLATION RULE & PRIVACY POLICY -->
+    <section id="terms" class="py-10 sm:py-14 px-3.5 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="glass-card rounded-3xl p-6 sm:p-10 border border-slate-200">
+        <div class="border-b border-slate-200 pb-5 mb-6 sm:mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+            Legal, MSME &amp; Service Policies
+          </span>
+          <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+            Terms &amp; Conditions, Cancellation &amp; Privacy Policy
+          </h2>
+          <p class="text-xs text-slate-500 mt-1">
+            Operated by {COMPANY_INFO.name} ({COMPANY_INFO.baseCity}) • {COMPANY_INFO.msmeStatus}
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 sm:gap-8 text-xs text-slate-600 leading-relaxed">
+          <div class="space-y-4">
+            <div>
+              <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">
+                1. Scope of Service (Strictly Own Fleet Policy)
+              </h3>
+              <p>
+                {COMPANY_INFO.name} provides commercial passenger cab rental and outstation travel
+                services exclusively using its own company-owned vehicles (Swift Dzire &amp; Maruti
+                Ertiga).{' '}
+                <strong>
+                  We do NOT accept third-party or vendor vehicles on monthly/daily rent or
+                  attachment, nor do we engage in buying, selling, or financing old/new vehicles.
+                </strong>{' '}
+                Any call or inquiry unrelated to passenger travel will not be entertained.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">
+                2. Tariff Structure, Billing &amp; Extra Charges
+              </h3>
+              <ul class="list-disc pl-4 space-y-1.5">
+                <li>
+                  <strong>Standard Outstation Tariff:</strong> Maruti Swift Dzire is billed at
+                  ₹1,000 base charge + ₹12/km; Maruti Ertiga is billed at ₹1,200 base charge +
+                  ₹14/km (unless booked under a declared fixed one-way route package such as Tata to
+                  Ranchi ₹1,800, Tata to Dhanbad ₹2,700, or Tata to Kolkata ₹5,000).
+                </li>
+                <li>
+                  <strong>Garage-to-Garage Calculation:</strong> Distance and time are calculated
+                  from our Jamshedpur dispatch point and back.
+                </li>
+                <li>
+                  <strong>Excluded Charges:</strong> Highway toll tax, state border tax,
+                  airport/railway station entry fees, and parking charges are payable extra by the
+                  passenger as per actual receipts.
+                </li>
+                <li>
+                  <strong>AC Policy:</strong> Air conditioning will remain switched off in steep
+                  hilly terrain or while the vehicle is parked/stationary.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">
+                3. Booking Confirmation &amp; ₹500 Cancellation Policy
+              </h3>
+              <ul class="list-disc pl-4 space-y-1.5">
+                <li>
+                  Bookings are confirmed only after telephonic ({COMPANY_INFO.callingDisplay}) or
+                  WhatsApp ({COMPANY_INFO.whatsappDisplay}) verification by our dispatch desk.
+                </li>
+                <li>
+                  <strong>Free Cancellation:</strong> Cancellations made well in advance before the
+                  vehicle is dispatched incur zero cancellation charges.
+                </li>
+                <li>
+                  <strong>Post-Dispatch Cancellation Charge (₹500):</strong> Once the cab has been
+                  dispatched for pickup, if the customer cancels the booking, a mandatory{' '}
+                  <strong>₹500 cancellation &amp; dispatch charge</strong> will apply.
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">
+                4. Passenger Conduct &amp; Luggage Safety
+              </h3>
+              <p>
+                Carrying illegal goods, contraband, flammable items, or exceeding the permitted
+                seating capacity (4 passengers in Dzire, 6 passengers in Ertiga) is strictly
+                prohibited. Passengers are responsible for their personal luggage, mobile phones,
+                and valuables during transit.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">
+                5. Privacy &amp; Data Protection Policy
+              </h3>
+              <p>
+                Customer information submitted on this website (Name, Mobile Number, Pickup Date,
+                and Location) is used strictly to confirm and execute cab reservations. We never
+                sell, rent, or share customer contact data with third-party marketing agencies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <Footer />
+  </body>
+</html>
