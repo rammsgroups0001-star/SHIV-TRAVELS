@@ -147,21 +147,35 @@ const fullLogoUrl = `${COMPANY_INFO.siteUrl}/logo.png`;
         <div class="grid lg:grid-cols-12 gap-8 sm:gap-10 items-center">
           <div class="lg:col-span-5">
             <div class="rounded-3xl bg-gradient-to-br from-slate-900 via-slate-800 to-blue-950 p-6 sm:p-7 text-white relative overflow-hidden">
-              <div class="flex items-center gap-4 mb-5">
-                <img
-                  src={COMPANY_INFO.founderPhotoUrl}
-                  onerror={`this.onerror=null;this.src='${COMPANY_INFO.founderPhotoFallback}';`}
-                  alt={COMPANY_INFO.founder.name}
-                  class="w-20 h-20 rounded-2xl object-cover border-2 border-blue-400 bg-slate-800 shrink-0"
-                />
-                <div>
-                  <span class="px-2.5 py-0.5 rounded-full bg-blue-500/20 text-blue-300 text-[11px] font-bold">
-                    {COMPANY_INFO.founder.role}
-                  </span>
-                  <h3 class="text-xl font-extrabold mt-1">{COMPANY_INFO.founder.name}</h3>
-                  <p class="text-xs text-slate-300 mt-1">
-                    Co-Founder: <strong class="text-white">{COMPANY_INFO.coFounder.name}</strong>
-                  </p>
+                            <div class="space-y-4 mb-5">
+                <div class="flex items-center gap-4">
+                  <img
+                    src={COMPANY_INFO.founderPhotoUrl}
+                    onerror={`this.onerror=null;this.src='${COMPANY_INFO.founderPhotoFallback}';`}
+                    alt={COMPANY_INFO.founder.name}
+                    class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border-2 border-blue-400 bg-slate-800 shrink-0"
+                  />
+                  <div>
+                    <span class="px-2.5 py-0.5 rounded-full bg-blue-500/20 text-blue-300 text-[11px] font-bold">
+                      {COMPANY_INFO.founder.role}
+                    </span>
+                    <h3 class="text-lg sm:text-xl font-extrabold mt-1">{COMPANY_INFO.founder.name}</h3>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-4 pt-3.5 border-t border-white/10">
+                  <img
+                    src={COMPANY_INFO.coFounderPhotoUrl || '/cofounder.png'}
+                    onerror="this.onerror=null;this.src='/cofounder.png';"
+                    alt={COMPANY_INFO.coFounder.name}
+                    class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border-2 border-emerald-400 bg-slate-800 shrink-0"
+                  />
+                  <div>
+                    <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[11px] font-bold">
+                      {COMPANY_INFO.coFounder?.role || 'Co-Founder'}
+                    </span>
+                    <h3 class="text-lg sm:text-xl font-extrabold mt-1">{COMPANY_INFO.coFounder.name}</h3>
+                  </div>
                 </div>
               </div>
 
