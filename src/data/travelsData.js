@@ -35,7 +35,7 @@ export const COMPANY_INFO = {
     role: 'Co-Founder',
   },
 
-  googleSheetScriptUrl: 'https://script.google.com/macros/s/AKfycbwkLjnDLGUzS4BWl0dmOu8DxBKajp9nrdkReBUVAby_VDt1N60GO2B9iMnPjDrSMdmTMg/exec',
+  googleSheetScriptUrl: 'https://script.google.com/macros/s/AKfycbxcNE9R9L_bO4_951dn6B1XhZC_x6EW2fDTIoNVzlNV1ylHWOsqOkIYrXlLGK2wY7hOrw/exec',
 
 };
 
