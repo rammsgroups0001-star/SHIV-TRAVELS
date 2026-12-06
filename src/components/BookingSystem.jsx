@@ -118,11 +118,11 @@ export default function BookingSystem() {
         });
       }
       setStatusMessage(
-        `✅ Dhanyawad ${custName}! Aapki cab inquiry (${routeSummary} - ${activeCar.value}) date ${travelDate} ke liye submit ho gayi hai. Turant confirmation ke liye niche WhatsApp par bhi message bhej dein.`
+        `✅ Thank you ${custName}! Your cab inquiry (${routeSummary} - ${activeCar.value}) for ${travelDate} has been submitted. Please also send a message on WhatsApp below for instant confirmation.`
       );
     } catch (err) {
       setStatusMessage(
-        'Inquiry receive ho gayi hai! Turant confirmation ke liye niche "Book on WhatsApp" button dabayein.'
+        'Your inquiry has been received! Please tap the "Instant Book on WhatsApp" button below for immediate confirmation.'
       );
     } finally {
       setIsSubmitting(false);
@@ -173,11 +173,11 @@ export default function BookingSystem() {
             <div className="p-3.5 rounded-2xl bg-amber-50 border border-amber-200 flex items-start gap-2.5">
               <AlertCircle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
               <p className="text-xs text-amber-950 leading-relaxed">
-                <strong>Important Notice:</strong> Hum keval apni khud ki gaadiyon se passenger cab
-                service dete hain.{' '}
+                <strong>Important Notice:</strong> We operate passenger cab services exclusively
+                with our own company vehicles.{' '}
                 <strong>
-                  Kripya gaadi rent/attachment par lagane ya purani gaadi kharidne-bechne ke liye
-                  call na karein.
+                  Please do not call for vehicle attachment, monthly car rental, or buying and
+                  selling used cars.
                 </strong>
               </p>
             </div>
@@ -514,7 +514,7 @@ export default function BookingSystem() {
                   required
                   value={custName}
                   onChange={(e) => setCustName(e.target.value)}
-                  placeholder="Apna poora naam likhein"
+                  placeholder="Enter your full name"
                   className="glass-input w-full px-4 py-3 rounded-xl text-sm font-medium"
                 />
               </div>
@@ -582,7 +582,7 @@ export default function BookingSystem() {
                 className="mt-1 rounded border-slate-300 text-blue-600 focus:ring-blue-500"
               />
               <label htmlFor="agreeTerms" className="text-xs text-slate-600 leading-relaxed">
-                I am booking a cab for passenger travel and agree to {COMPANY_INFO.name}&apos;{' '}
+                I am booking a cab for passenger travel and agree to {COMPANY_INFO.name}&apos;s{' '}
                 <a href="#terms" className="text-blue-600 font-semibold underline">
                   Terms &amp; Conditions (including ₹500 post-dispatch cancellation policy)
                 </a>
