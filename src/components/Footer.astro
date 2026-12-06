@@ -1,0 +1,129 @@
+---
+import { COMPANY_INFO } from '../data/travelsData.js';
+import { ShieldCheck, PhoneCall, MapPin, MessageCircle, Instagram, FileSpreadsheet } from 'lucide-react';
+---
+
+<!-- CONTACT INFORMATION & FOOTER -->
+<footer id="contact" class="bg-slate-950 text-slate-300 pt-14 pb-24 md:pb-10 px-4 sm:px-6 lg:px-8 mt-10">
+  <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
+    <div>
+      <h3 class="text-white text-xl font-extrabold tracking-tight">{COMPANY_INFO.name}</h3>
+      <p class="text-xs text-slate-400 mt-3 leading-relaxed">
+        Reliable passenger cab service operating from {COMPANY_INFO.baseCity} for Ranchi, Dhanbad,
+        Kolkata &amp; outstation family trips.
+      </p>
+      <div class="mt-4 inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs text-emerald-400 font-semibold">
+        <ShieldCheck className="w-4 h-4 shrink-0" /> {COMPANY_INFO.msmeStatus}
+      </div>
+    </div>
+
+    <div>
+      <h4 class="text-white font-bold text-sm mb-3">Quick Links</h4>
+      <ul class="space-y-2 text-xs text-slate-400">
+        <li><a href="#home" class="hover:text-white transition">• Home &amp; Fare Calculator</a></li>
+        <li><a href="#packages" class="hover:text-white transition">• Tata Fixed Route Packages</a></li>
+        <li><a href="#fleet" class="hover:text-white transition">• Swift Dzire &amp; Ertiga Tariff</a></li>
+        <li><a href="#founder" class="hover:text-white transition">• Founder &amp; Co-Founder</a></li>
+        <li>
+          <a href="#terms" class="hover:text-white transition">
+            • Terms, Cancellation &amp; Privacy Policy
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-white font-bold text-sm mb-3">Contact Information</h4>
+      <ul class="space-y-3 text-xs">
+        <li class="flex items-start gap-2.5">
+          <PhoneCall className="w-4 h-4 text-blue-400 shrink-0 mt-0.5" />
+          <div>
+            <span class="text-slate-400 block">Calling Helpline:</span>
+            <a
+              href={`tel:+91${COMPANY_INFO.callingRaw}`}
+              class="text-white font-bold text-sm hover:text-blue-400"
+            >
+              {COMPANY_INFO.callingDisplay}
+            </a>
+          </div>
+        </li>
+        <li class="flex items-start gap-2.5">
+          <MessageCircle className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+          <div>
+            <span class="text-slate-400 block">WhatsApp Booking Number:</span>
+            <a
+              href={`https://wa.me/${COMPANY_INFO.whatsappRaw}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-emerald-400 font-bold text-sm hover:underline"
+            >
+              {COMPANY_INFO.whatsappDisplay}
+            </a>
+          </div>
+        </li>
+        <li class="flex items-start gap-2.5">
+          <MapPin className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+          <div>
+            <span class="text-slate-400 block">Service Area:</span>
+            <span class="text-white">{COMPANY_INFO.baseCity} (Doorstep Pickup)</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-white font-bold text-sm mb-3">Connect &amp; Instant Booking</h4>
+      <div class="space-y-2.5">
+        <a
+          href={`https://wa.me/${COMPANY_INFO.whatsappRaw}?text=Hello%20Shiv%20Travels,%20I%20want%20to%20book%20a%20cab.`}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition"
+        >
+          <MessageCircle className="w-4 h-4" /> WhatsApp: {COMPANY_INFO.whatsappDisplay}
+        </a>
+        <a
+          href={COMPANY_INFO.instagramUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full bg-gradient-to-r from-pink-600 to-purple-600 hover:opacity-95 text-white font-bold text-xs py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition"
+        >
+          <Instagram className="w-4 h-4" /> Follow on Instagram ({COMPANY_INFO.instagramHandle})
+        </a>
+      </div>
+      <p class="text-[11px] text-slate-500 mt-3 flex items-center gap-1.5">
+        <FileSpreadsheet className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+        <span>Google Sheets Booking Log Ready</span>
+      </p>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-2 text-center">
+    <p>© 2026 {COMPANY_INFO.name}. All Rights Reserved.</p>
+    <p>
+      Website by <span class="text-slate-300 font-semibold">RAMMS GROUPS</span>
+    </p>
+  </div>
+</footer>
+
+<!-- STICKY BOTTOM MOBILE ACTION BAR -->
+<div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-lg border-t border-slate-200 px-3 py-2.5 shadow-[0_-6px_20px_rgba(15,23,42,0.08)]">
+  <div class="grid grid-cols-2 gap-2.5 max-w-md mx-auto">
+    <a
+      href={`tel:+91${COMPANY_INFO.callingRaw}`}
+      class="bg-blue-600 active:scale-95 text-white font-bold text-xs py-3 px-3 rounded-xl flex items-center justify-center gap-1.5 shadow-sm transition"
+    >
+      <PhoneCall className="w-4 h-4" />
+      <span>Call Now</span>
+    </a>
+    <a
+      href={`https://wa.me/${COMPANY_INFO.whatsappRaw}?text=Hello%20Shiv%20Travels,%20I%20want%20to%20book%20a%20cab.`}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="bg-emerald-600 active:scale-95 text-white font-bold text-xs py-3 px-3 rounded-xl flex items-center justify-center gap-1.5 shadow-sm transition"
+    >
+      <MessageCircle className="w-4 h-4" />
+      <span>WhatsApp</span>
+    </a>
+  </div>
+</div>
