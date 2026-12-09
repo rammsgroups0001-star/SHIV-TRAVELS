@@ -1,7 +1,7 @@
 export const COMPANY_INFO = {
-  name: 'SHIV TRAVELS',
+  name: 'SHIV TRAVELS JSR',
   tagline: 'Passenger Cab & Outstation Tours',
-  siteUrl: 'https://shivtravels.in',
+  siteUrl: 'https://shivtravelsjsr.in',
 
   // Calling aur WhatsApp Numbers
   callingDisplay: '+91 93047 07987',
